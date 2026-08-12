@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Problemas com o Uso de Tecnologias</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      color: #172033;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #101c3a, #2457a6);
+      color: white;
+      padding: 22px 8%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 3px 15px rgba(0,0,0,.15);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo { font-size: 1.25rem; font-weight: 800; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+    nav a:hover { opacity: .75; }
+    .hero {
+      min-height: 72vh;
+      display: flex;
+      align-items: center;
+      padding: 70px 8%;
+      background:
+        radial-gradient(circle at 85% 25%, rgba(76,161,255,.35), transparent 28%),
+        linear-gradient(135deg, #0e1830, #173b73 60%, #2867b8);
+      color: white;
+    }
+    .hero-content { max-width: 800px; }
+    .tag {
+      display: inline-block;
+      background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.25);
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2.3rem, 6vw, 4.8rem); line-height: 1.05; margin-bottom: 20px; }
+    .hero p { font-size: 1.15rem; max-width: 680px; color: #e4ecfa; }
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      background: white;
+      color: #174b92;
+      text-decoration: none;
+      font-weight: 800;
+    }
+    section { padding: 70px 8%; }
+    .section-title { text-align: center; margin-bottom: 38px; }
+    .section-title h2 { font-size: 2rem; color: #173b73; }
+    .section-title p { color: #657086; margin-top: 8px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 8px 25px rgba(20,45,90,.08);
+      border: 1px solid #e5ebf5;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 12px 30px rgba(20,45,90,.13); }
+    .icon { font-size: 2rem; margin-bottom: 12px; }
+    .card h3 { color: #173b73; margin-bottom: 9px; }
+    .card p { color: #59657a; }
+    .highlight {
+      background: #e9f1ff;
+    }
+    .tips {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(20,45,90,.08);
+    }
+    .tips li { margin: 13px 0; list-style: none; }
+    .tips li::before { content: "✓"; color: #2457a6; font-weight: bold; margin-right: 10px; }
+    footer {
+      background: #101c3a;
+      color: #cbd6ea;
+      text-align: center;
+      padding: 28px 8%;
+    }
+    footer strong { color: white; }
+    @media (max-width: 700px) {
+      nav { flex-direction: column; }
+      nav a { margin: 0 8px; font-size: .9rem; }
+      .hero { min-height: 65vh; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Tecnologia em Foco</div>
+    <div>
+      <a href="#problemas">Problemas</a>
+      <a href="#impactos">Impactos</a>
+      <a href="#solucoes">Soluções</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="tag">Conscientização digital</span>
+      <h1>Problemas com o uso de tecnologias</h1>
+      <p>
+        A tecnologia facilita a comunicação, os estudos e o trabalho, mas o uso
+        exagerado ou inadequado também pode trazer consequências para a rotina,
+        os relacionamentos e a sociedade.
+      </p>
+      <a class="button" href="#problemas">Conheça os principais problemas</a>
+    </div>
+  </section>
+
+  <section id="problemas">
+    <div class="section-title">
+      <h2>Principais problemas</h2>
+      <p>Alguns dos efeitos mais comuns do uso excessivo ou inadequado da tecnologia.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">📱</div>
+        <h3>Uso excessivo</h3>
+        <p>Passar muitas horas em celulares, computadores e outros dispositivos pode atrapalhar a rotina e diminuir o tempo dedicado a outras atividades.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🧠</div>
+        <h3>Distração</h3>
+        <p>Notificações e redes sociais podem dificultar a concentração durante os estudos, o trabalho e outras tarefas.</p>
+      </article>
+      <article class="card">
+        <div class="icon">👥</div>
+        <h3>Isolamento social</h3>
+        <p>Quando a tecnologia substitui grande parte das interações presenciais, algumas pessoas podem se afastar do convívio social.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🔒</div>
+        <h3>Privacidade</h3>
+        <p>Compartilhar informações pessoais sem cuidado pode aumentar os riscos de exposição de dados e golpes.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📰</div>
+        <h3>Desinformação</h3>
+        <p>Conteúdos falsos podem se espalhar rapidamente, por isso é importante verificar as informações antes de compartilhá-las.</p>
+      </article>
+      <article class="card">
+        <div class="icon">💻</div>
+        <h3>Cyberbullying</h3>
+        <p>Ofensas, ameaças ou humilhações feitas pela internet podem causar impactos negativos nas pessoas.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="impactos" class="highlight">
+    <div class="section-title">
+      <h2>Impactos no dia a dia</h2>
+      <p>O problema não está na tecnologia em si, mas também na forma como ela é utilizada.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3>📚 Estudos</h3>
+        <p>O excesso de notificações e entretenimento pode atrapalhar a atenção e a organização dos estudos.</p>
+      </article>
+      <article class="card">
+        <h3>🗣️ Relacionamentos</h3>
+        <p>O uso constante do celular pode diminuir momentos de conversa e convivência presencial.</p>
+      </article>
+      <article class="card">
+        <h3>⏰ Rotina</h3>
+        <p>Ficar conectado por muito tempo pode fazer com que tarefas importantes sejam deixadas para depois.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="solucoes">
+    <div class="section-title">
+      <h2>Como usar a tecnologia de forma mais saudável?</h2>
+      <p>Pequenas atitudes podem ajudar a equilibrar o uso dos dispositivos.</p>
+    </div>
+    <div class="tips">
+      <ul>
+        <li>Estabelecer horários para usar redes sociais e jogos.</li>
+        <li>Desativar notificações desnecessárias durante os estudos.</li>
+        <li>Fazer pausas e realizar atividades longe das telas.</li>
+        <li>Evitar compartilhar dados pessoais com desconhecidos.</li>
+        <li>Verificar a fonte de uma notícia antes de compartilhá-la.</li>
+        <li>Priorizar momentos de convivência com família e amigos.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Uso consciente da tecnologia</strong> — Informação, equilíbrio e responsabilidade.</p>
+</footer>
+
+</body>
+</html>
